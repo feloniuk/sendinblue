@@ -1,0 +1,10 @@
+a[target=_blank].sendinblue-connect-btn {
+  .sw-button__content {
+    color: #fff;
+    text-align: center;
+  }
+
+  &::after {
+    display: none;
+  }
+}
